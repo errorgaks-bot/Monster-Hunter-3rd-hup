@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monster Hunter Hub</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1019;
+  color: #fff;
+  line-height: 1.8;
+}
+
+header {
+  background: #111c2b;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 2px solid #258bd5;
+}
+
+.logo {
+  color: #54baff;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 15px;
+  background: #142235;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #54baff;
+}
+
+.hero {
+  text-align: center;
+  padding: 85px 20px;
+  background:
+    linear-gradient(135deg, #102a46, #101522 75%);
+}
+
+.hero h1 {
+  font-size: 34px;
+  color: #65c1ff;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #c4d2e2;
+  max-width: 550px;
+  margin: auto;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 30px;
+  background: #1686d1;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+section {
+  padding: 45px 20px;
+  max-width: 950px;
+  margin: auto;
+}
+
+h2 {
+  color: #65c1ff;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: #172437;
+  border: 1px solid #293e59;
+  border-radius: 12px;
+  padding: 22px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #54baff;
+}
+
+.card .icon {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  color: #7bcaff;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #c0cbd9;
+  font-size: 14px;
+}
+
+.info {
+  background: #142235;
+  border-right: 4px solid #1686d1;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+footer {
+  text-align: center;
+  background: #080d15;
+  padding: 25px;
+  color: #8798aa;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🐉 MONSTER HUNTER HUB</div>
+  <p>بوابتك إلى عالم الصيد</p>
+</header>
+
+<nav>
+  <a href="#home">الرئيسية</a>
+  <a href="#game">اللعبة</a>
+  <a href="#translation">الترجمة</a>
+  <a href="#multiplayer">اللعب الجماعي</a>
+  <a href="#guide">دليل الصياد</a>
+</nav>
+
+<div class="hero" id="home">
+  <h1>مرحباً أيها الصياد!</h1>
+  <p>
+    استعد لدخول عالم Monster Hunter Portable 3rd.
+    كل ما تحتاجه لبدء رحلتك وتجهيز اللعبة في مكان واحد.
+  </p>
+  <a href="#game" class="btn">ابدأ رحلتك ⚔️</a>
+</div>
+
+<section id="game">
+  <h2>🎮 تجهيز اللعبة</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="icon">📱</div>
+      <h3>محاكي PPSSPP</h3>
+      <p>تعرف على المحاكي ومتطلبات تشغيل اللعبة.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">💿</div>
+      <h3>ملفات اللعبة</h3>
+      <p>معلومات عن النسخة الأصلية ومصادر الحصول عليها بشكل قانوني.</p>
+    </div>
+  </div>
+</section>
+
+<section id="translation">
+  <h2>🌐 الترجمة</h2>
+  <div class="info">
+    <h3>اجعل اللعبة أسهل للفهم!</h3>
+    <p>
+      هنا سنشرح كيفية تجهيز ملفات الترجمة
+      وتثبيتها والتأكد من توافقها مع نسخة اللعبة.
+    </p>
+    <p>سيتم إضافة دليل التثبيت قريباً.</p>
+  </div>
+</section>
+
+<section id="multiplayer">
+  <h2>👥 اللعب الجماعي</h2>
+  <div class="info">
+    <h3>اصطد مع أصدقائك!</h3>
+    <p>
+      سنضيف شرحاً لإعداد اللعب الجماعي
+      باستخدام PPSSPP وكيفية الاتصال بين اللاعبين.
+    </p>
+  </div>
+</section>
+
+<section id="guide">
+  <h2>📖 دليل الصياد المبتدئ</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="icon">⚔️</div>
+      <h3>الأسلحة</h3>
+      <p>تعرف على أنواع الأسلحة وكيفية تطويرها.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🛡️</div>
+      <h3>الدروع</h3>
+      <p>تعلم صناعة الدروع والمهارات.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🐲</div>
+      <h3>الوحوش</h3>
+      <p>تعرف على الوحوش ونقاط ضعفها.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>MONSTER HUNTER HUB</p>
+  <p>موقع من صنع محبي Monster Hunter</p>
+  <p>© 2026 - Fan Website</p>
+</footer>
+
+</body>
+</html>
