@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Monster Hunter Hub</title>
 
 <style>
@@ -55,8 +56,7 @@ nav a:hover {
 .hero {
   text-align: center;
   padding: 85px 20px;
-  background:
-    linear-gradient(135deg, #102a46, #101522 75%);
+  background: linear-gradient(135deg, #102a46, #101522 75%);
 }
 
 .hero h1 {
@@ -129,6 +129,13 @@ h2 {
   font-size: 14px;
 }
 
+.monsters-card {
+  display: block;
+  text-decoration: none;
+  color: white;
+  cursor: pointer;
+}
+
 .info {
   background: #142235;
   border-right: 4px solid #1686d1;
@@ -173,7 +180,9 @@ footer {
 
 <section id="game">
   <h2>🎮 تجهيز اللعبة</h2>
+
   <div class="cards">
+
     <div class="card">
       <div class="icon">📱</div>
       <h3>محاكي PPSSPP</h3>
@@ -185,11 +194,13 @@ footer {
       <h3>ملفات اللعبة</h3>
       <p>معلومات عن النسخة الأصلية ومصادر الحصول عليها بشكل قانوني.</p>
     </div>
+
   </div>
 </section>
 
 <section id="translation">
   <h2>🌐 الترجمة</h2>
+
   <div class="info">
     <h3>اجعل اللعبة أسهل للفهم!</h3>
     <p>
@@ -202,6 +213,7 @@ footer {
 
 <section id="multiplayer">
   <h2>👥 اللعب الجماعي</h2>
+
   <div class="info">
     <h3>اصطد مع أصدقائك!</h3>
     <p>
@@ -213,7 +225,9 @@ footer {
 
 <section id="guide">
   <h2>📖 دليل الصياد المبتدئ</h2>
+
   <div class="cards">
+
     <div class="card">
       <div class="icon">⚔️</div>
       <h3>الأسلحة</h3>
@@ -226,11 +240,15 @@ footer {
       <p>تعلم صناعة الدروع والمهارات.</p>
     </div>
 
-    <div class="card">
+    <a href="monsters.html" class="card monsters-card">
       <div class="icon">🐲</div>
-      <a href="monsters.html">الوحوش</a>
+      <h3>الوحوش</h3>
       <p>تعرف على الوحوش ونقاط ضعفها.</p>
-    </div>
+      <p style="color:#54baff; margin-top:10px;">
+        اضغط للدخول ←
+      </p>
+    </a>
+
   </div>
 </section>
 
